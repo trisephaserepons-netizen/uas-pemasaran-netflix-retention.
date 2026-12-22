@@ -1,0 +1,8 @@
+metrik,nilai_asumsi_akademik,satuan,keterangan
+arpu,80000,IDR_per_bulan,Asumsi simulasi akademik
+margin_kontribusi,40,persen,Asumsi simulasi akademik
+kontribusi_bulanan,32000,IDR_per_bulan,Hasil simulasi akademik
+churn_bulanan,5,persen,Asumsi simulasi akademik
+clv_sederhana,640000,IDR,Hasil simulasi akademik
+cac,120000,IDR,Asumsi simulasi akademik
+rasio_clv_cac,5.33,rasio,Hasil simulasi akademik
